@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" id="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+        <br><br>
+
+        <label>Mobile Number:</label>
+        <input type="tel" id="phone" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" required>
+        <br><br>
+
+        <p>Gender:</p>
+
+        <input type="radio" id="male" value="Male">
+        <label>Male</label>
+
+        <input type="radio" id="female" value="Female">
+        <label>Female</label>
+
+        <br><br>
+
+        <p>Interests:</p>
+
+        <input type="checkbox" id="coding" value="Coding">
+        <label>Coding</label>
+
+        <input type="checkbox" id="sports" value="Sports">
+        <label>Sports</label>
+
+        <br><br>
+
+        <label>Select Course:</label>
+
+        <select id="course" required>
+            <option value="">Choose a course</option>
+            <option value="BCA">BCA</option>
+            <option value="BBA">BBA</option>
+            <option value="BCom">B.Com</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>
+
+<!-- 
+Forms: <form> groups user input fields.
+Labels: <label> describes an input and connects to it using for and id.
+Input types: text, email, tel and password accept different kinds of input.
+Radio buttons: Allow the user to select one option from a group.
+Checkboxes: Allow the user to select multiple options.
+Dropdowns: <select> and <option> provide a list of choices.
+Buttons: Submit and reset buttons submit or clear the form.
+Basic validation: required asks the browser to check that a field has a value before submission.
+Form attributes: name identifies a field in submitted form data; value specifies the value associated with an option. 
+value is the payload
+-->

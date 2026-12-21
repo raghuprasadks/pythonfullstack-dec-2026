@@ -1,0 +1,28 @@
+Diagram
+
+excel,databases
+
+millions of users
+
+fundamentals
+
+1st standard write essay on something - no
+10 th standard - yes
+
+same thing , first , alphabets, then words , sentences , eventually essay
+
+HTML (HyperText Markup Language) creates the structure. It acts as the skeleton of a webpage, defining raw content like headings, paragraphs, images, links, and forms
+
+CSS (Cascading Style Sheets) controls the visual design. It handles colors, fonts, spacing, page layouts, and responsive sizing so the site looks good on both phones and desktops
+
+JavaScript (JS) adds interactivity and behavior. It makes the page dynamic by responding to clicks, validating forms, running animations, and updating content without reloading the page
+
+python 
+
+sql(database)
+
+vs code 
+
+terminal 
+
+cd

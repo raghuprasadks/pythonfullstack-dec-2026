@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Bootstrap?</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .plain-btn {
+            box-sizing: border-box;
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: #0d6efd;
+            color: #ffffff;
+            border: 1px solid #0d6efd;
+            border-radius: 6px;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+        }
+        .plain-btn:hover {
+            background-color: #0b5ed7;
+        }
+    </style>
+</head>
+<body class="p-4">
+
+    <h3>Same Button, Two Ways</h3>
+    <div class="d-flex gap-3 align-items-center mt-3">
+        <a href="#" class="plain-btn">Plain CSS Button</a>
+        <a href="#" class="btn btn-primary">Bootstrap Button</a>
+        <button type="button" class="btn btn-danger">Danger</button>
+    </div>
+
+</body>
+</html>
+
+<!-- 
+
+Plain CSS gives you full control, but writing layouts, 
+responsiveness, and consistent UI rules from scratch takes time and repeats a lot of boilerplate.
+Bootstrap gives you pre-tested grids, components, and utility classes so students can build clean,
+responsive pages quickly, while still leaving custom CSS for brand-specific overrides. 
+
+A **normal kitchen** is plain CSS: every cabinet, shelf, and joint is built from scratch, 
+so you can customize anything, but setup takes longer and consistency requires extra effort.
+
+A **modular kitchen** is Bootstrap: standardized units snap together fast 
+and look uniform out of the box,
+and you can still add custom finishes where you want something unique.
+
+Styling is done through class, 
+and what kind of styling you want is the value you pass in—like class="btn btn-danger"
+
+"class decides how the button looks; type decides what the browser actually
+does when someone clicks it."
+
+
+p-0 → 0
+
+p-1 → 0.25rem (4px)
+
+p-2 → 0.5rem (8px)
+
+p-3 → 1rem (16px)
+
+p-4 → 1.5rem (24px)
+
+-->
+

@@ -1,0 +1,35 @@
+## Library Management System — Steps 
+
+1\. Create the project structure — Create `app.py`, `pages/`, and `static/` folders.
+
+2\. Create the database — Use SQLite to create `library.db` with two tables: `users` and `books`.
+
+3\. Create the HTML pages — Build `register.html`, `login.html`, `dashboard.html`, and `books.html`.
+
+4\. Connect CSS and JavaScript — Link `style.css` and `script.js` to the HTML pages.
+
+5\. Configure Flask — Set up Flask routes to serve the HTML pages without using Jinja templates.
+
+6\. Implement user registration — Accept user details, validate inputs, hash passwords, and store users in SQLite.
+
+7\. Implement login — Verify credentials and create a Flask session for the logged-in user.
+
+8\. Implement logout — Clear the session when the user logs out.
+
+9\. Protect pages and APIs — Check the session before allowing access to the dashboard, books page, and book APIs.
+
+10\. Implement Add Book — Use JavaScript `fetch()` to send book details to Flask, which saves them in SQLite.
+
+11\. Implement View Books — Fetch all books from SQLite through a Flask API and display them using JavaScript.
+
+12\. Implement Delete Book — Send a DELETE request to remove a selected book from SQLite.
+
+13\. Implement Edit Book — Send a PUT request to update a book's title and author.
+
+14\. Display the user's name — Retrieve the name stored in the Flask session and display a personalized welcome message on the dashboard.
+
+15\. Test the application — Verify registration, login, logout, session protection, and all book CRUD operations.
+
+Technologies used: HTML, CSS, JavaScript, Python, Flask, and SQLite.
+
+Concepts covered: REST APIs, JSON, `fetch()`, password hashing, sessions, input validation, SQL injection prevention, and CRUD operations.

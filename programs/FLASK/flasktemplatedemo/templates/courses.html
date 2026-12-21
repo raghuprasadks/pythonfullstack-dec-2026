@@ -1,0 +1,14 @@
+
+{% extends "base.html" %}
+
+{% block title %}Courses - ABC College{% endblock %}
+
+{% block content %}
+    <h2>Our Courses</h2>
+
+    <ul>
+        {% for course in courses %}
+            <li>{{ course }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

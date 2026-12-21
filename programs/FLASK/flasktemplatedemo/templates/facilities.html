@@ -1,0 +1,14 @@
+
+{% extends "base.html" %}
+
+{% block title %}Facilities - ABC College{% endblock %}
+
+{% block content %}
+    <h2>College Facilities</h2>
+
+    <ul>
+        {% for facility in facilities %}
+            <li>{{ facility }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

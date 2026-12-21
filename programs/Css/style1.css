@@ -1,0 +1,11 @@
+
+body {
+    background-color: lightyellow;
+    font-family: Arial, sans-serif;
+}
+
+.external-example {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}

@@ -1,0 +1,23 @@
+Jinja is a template engine that allows us to combine HTML with dynamic data from Python.
+
+1. Normal HTML
+
+<h1>Welcome to ABC College</h1>
+<p>Location: Bengaluru</p>
+
+2.HTML with Jinja
+
+<h1>Welcome to {{ college }}</h1>
+<p>Location: {{ location }}</p>
+
+HTML defines the webpage structure.
+
+In your Python file, you pass the values:
+
+return render_template(
+    "index.html",
+    college="ABC College",
+    location="Bengaluru"
+)
+
+Jinja dynamically generates HTML using data and logic.

@@ -1,0 +1,231 @@
+=>SQL command categories
+
+DDL — Data Definition Language
+Used to define or change the structure of a database.
+- CREATE — creates a table.
+- ALTER — changes a table's structure.
+- DROP — removes a table.
+
+DML — Data Manipulation Language
+Used to insert, modify, or remove records.
+- INSERT — adds records.
+- UPDATE — modifies records.
+- DELETE — removes records.
+
+DQL — Data Query Language
+Used to retrieve data from a database.
+- SELECT — retrieves records.
+- WHERE — filters records when used with a query.
+
+=>Create the students table
+
+CREATE TABLE students (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    course TEXT NOT NULL,
+    email TEXT NOT NULL
+);
+
+=>Insert student records
+
+INSERT INTO students (name, course, email)
+VALUES ('Rahul', 'BCA', 'rahul@example.com');
+
+INSERT INTO students (name, course, email)
+VALUES ('Priya', 'BBA', 'priya@example.com');
+
+INSERT INTO students (name, course, email)
+VALUES ('Amit', 'BCA', 'amit@example.com');
+
+=>Display all student records
+
+SELECT * FROM students;
+
+=>Display selected columns
+
+SELECT name, course FROM students;
+
+=>Update a student record
+
+UPDATE students
+SET course = 'BBA'
+WHERE id = 1;
+
+=>Delete a student record
+
+DELETE FROM students
+WHERE id = 3;
+
+=>extra commands
+
+=>alter
+
+ALTER TABLE students
+ADD COLUMN phone TEXT;
+
+PRAGMA table_info(students);
+
+ALTER TABLE students
+DROP COLUMN phone;
+
+PRAGMA table_info(students);
+
+=>DROP
+
+CREATE TABLE demo (
+    id INTEGER PRIMARY KEY,
+    name TEXT
+);
+
+INSERT INTO demo (id, name)
+VALUES (1, 'Rahul');
+
+SELECT * FROM demo;
+
+DROP TABLE demo;
+
+SELECT * FROM demo;
+
+# =>Student Assignments
+
+## Assignment 1: SQL practice in DB Browser for SQLite
+
+Objective: Practise basic SQL commands.
+
+Create a table called `employees` with the following columns:
+
+- `id` — Primary Key, Auto Increment
+- `name` — Employee name
+- `department` — Department name
+- `salary` — Employee salary
+- `email` — Employee email
+
+Tasks
+
+1. Create the `employees` table.
+2. Insert at least 5 employee records.
+3. Display all employees.
+4. Display only employee names and salaries.
+5. Find employees belonging to the IT department.
+6. Update one employee's salary.
+7. Change one employee's department.
+8. Delete one employee record.
+9. Display employees whose salary is greater than ₹30,000.
+
+## Assignment 2: Employee Management System
+
+Objective: Connect Flask with SQLite and perform CRUD operations.
+
+Create a web application similar to the Student Management System demonstrated in class.
+
+Each employee should have:
+
+- Employee ID
+- Name
+- Department
+- Salary
+- Email
+
+Requirements
+
+1. Display all employees on the home page.
+2. Create an Add Employee form.
+3. Save employee details in the SQLite database.
+4. Add an Edit option to update employee details.
+5. Add a Delete option to remove an employee.
+6. Display the updated employee list after every operation.
+
+Expected result: A working Employee Management System using Flask, HTML forms, SQLite, and SQL.
+
+## Assignment 3: College Course Management System
+
+Objective: Practise CRUD operations using a different set of data.
+
+Create a `courses` table with these fields:
+
+- Course ID
+- Course Name
+- Duration
+- Fees
+
+Requirements
+
+1. Display all available courses.
+2. Add a new course.
+3. Edit course details.
+4. Delete a course.
+5. Display course fees along with course names.
+
+Example records:
+
+| Course Name     | Duration | Fees    |
+| --------------- | -------- | ------- |
+| Python          | 3 months | ₹8,000  |
+| Java            | 4 months | ₹10,000 |
+| Web Development | 3 months | ₹9,000  |
+| Data Analytics  | 5 months | ₹15,000 |
+
+## Assignment 4: Library Book Management System
+
+Objective: Apply the same concepts to a library.
+
+Create a `books` table containing:
+
+- Book ID
+- Book Name
+- Author
+- Category
+- Price
+
+Requirements
+
+1. Display all books.
+2. Add new books.
+3. Edit book details.
+4. Delete books.
+5. Display books belonging to a particular category.
+6. Display books whose price is greater than ₹500.
+
+Students must implement the SQL queries and connect them to Flask routes.
+
+## Assignment 5: Product Management System
+
+Objective: Build a simple product management application.
+
+Create a `products` table with:
+
+- Product ID
+- Product Name
+- Category
+- Price
+- Quantity
+
+Requirements
+
+1. Display all products.
+2. Add a product through an HTML form.
+3. Edit product price and quantity.
+4. Delete a product.
+5. Display products belonging to a selected category.
+6. Display products with quantity less than 10.
+
+## Suggested difficulty level
+
+Assignment 1 — SQL practice
+
+Easy
+
+Focus: CREATE, INSERT, SELECT, UPDATE, DELETE and WHERE.
+
+Assignment 2 — Employee Management
+
+Medium
+
+Focus: Flask routes, forms, templates, database connectivity and CRUD.
+
+Assignments 3–5 — Independent projects
+
+Practice
+
+Focus: Reusing the same structure with different database tables and requirements.
+

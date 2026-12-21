@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+        }
+
+        table {
+            margin-top: 20px;
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Management System</h1>
+
+    <input type="number" id="rollNo" placeholder="Roll No">
+    <input type="text" id="name" placeholder="Name">
+    <input type="number" id="marks" placeholder="Marks">
+
+    <br>
+
+    <button onclick="addStudent()">Add Student</button>
+    <button onclick="updateStudent()">Update Student</button>
+    <button onclick="deleteStudent()">Delete Student</button>
+
+    <h2>Student List</h2>
+
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Marks</th>
+        </tr>
+
+        <tbody id="studentList"></tbody>
+    </table>
+
+
+    <script>
+
+        // Constructor
+        function Student(rollNo, name, marks) {
+
+            this.rollNo = rollNo;
+            this.name = name;
+            this.marks = marks;
+
+        }
+
+
+        // Array
+        let students = [];
+
+
+        // CREATE
+        function addStudent() {
+
+            let rollNo = Number(document.getElementById("rollNo").value);
+            let name = document.getElementById("name").value;
+            let marks = Number(document.getElementById("marks").value);
+
+            let student = new Student(rollNo, name, marks);
+
+            students.push(student);
+
+            displayStudents();
+
+        }
+
+
+        // READ
+        function displayStudents() {
+
+            let output = "";
+
+            for (let i = 0; i < students.length; i++) {
+
+                output += `
+                    <tr>
+                        <td>${students[i].rollNo}</td>
+                        <td>${students[i].name}</td>
+                        <td>${students[i].marks}</td>
+                    </tr>   
+                `;
+            }
+
+            document.getElementById("studentList").innerHTML = output;
+
+        }
+
+
+        // UPDATE
+        function updateStudent() {
+
+            let rollNo = Number(document.getElementById("rollNo").value);
+            let name = document.getElementById("name").value;
+            let marks = Number(document.getElementById("marks").value);
+
+            for (let i = 0; i < students.length; i++) {
+
+                if (students[i].rollNo === rollNo) {
+
+                    students[i].name = name;
+                    students[i].marks = marks;
+
+                }
+            }
+
+            displayStudents();
+
+        }
+
+
+        // DELETE
+        function deleteStudent() {
+
+            let rollNo = Number(document.getElementById("rollNo").value);
+
+            for (let i = 0; i < students.length; i++) {
+
+                if (students[i].rollNo === rollNo) {
+
+                    students.splice(i, 1); 
+
+                }
+            }
+
+            displayStudents();
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}College Website{% endblock %}</title>
+    <!-- <link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"> -->
+</head>
+<body>
+
+    <h1>ABC College</h1>
+
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/courses">Courses</a> |
+        <a href="/facilities">Facilities</a>
+    </nav>
+
+    <hr>
+
+    {% block content %}
+    {% endblock %}
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <h1>CSS Selectors</h1>
+
+    <h2>Element Selector</h2>
+    <p>This paragraph is styled using an element selector.</p>
+
+    <h2>Class Selector</h2>
+    <p style="color: red;"  class="highlight">This paragraph uses a class selector.</p>
+    <p class="highlight">This paragraph uses the same class.</p>
+
+    <h2>ID Selector</h2>
+    <p id="special">This paragraph uses an ID selector.</p>
+
+    <h2>Grouping Selector</h2>
+    <h3>First Heading</h3>
+    <h4>Second Heading</h4>
+
+    <h2>Descendant Selector</h2>
+    <div class="box">
+        <p>This paragraph is inside the box.</p>
+    </div>
+
+    <p>This paragraph is outside the box.</p>
+
+</body>
+</html>
+
+<!-- Css specificity
+
+Inline styles (style="...")
+
+ID selectors (#special)
+
+Class / attribute / pseudo-class selectors (.highlight, [type="email"], :hover)
+
+Element / pseudo-element selectors (p, h1, ::before)
+
+Universal selector (*) -->
+
+<!-- 
+Element selector: Targets all elements of a particular type, such as p.
+Class selector: Targets elements with a particular class, using .highlight.
+ID selector: Targets an element with a specific ID, using #special.
+Universal selector: Targets every element using *.
+Grouping selector: Applies the same styling to multiple selectors separated by commas.
+Descendant selector: Targets elements inside another element, such as .box p. -->

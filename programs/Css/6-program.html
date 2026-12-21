@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox vs Grid</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            padding: 20px;
+        }
+
+        /* 1. FLEXBOX (1D): Single row for the navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between; /* Brand left, links right */
+            align-items: center;            /* Vertical center */
+            background-color: #174a7e;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* 2. GRID (2D): Rows AND columns locked together */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 equal columns */
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- FLEXBOX: 1D layout (one line) -->
+    <nav class="navbar">
+        <h2>Kaushalya</h2>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- GRID: 2D layout (rows and columns) -->
+    <div class="card-grid">
+        <div class="card"><h3>BCA</h3><p>Computer Applications</p></div>
+        <div class="card"><h3>BBA</h3><p>Business Administration</p></div>
+        <div class="card"><h3>B.Com</h3><p>Commerce</p></div>
+        <div class="card"><h3>B.Sc</h3><p>Data Science</p></div>
+    </div>
+
+</body>
+</html>

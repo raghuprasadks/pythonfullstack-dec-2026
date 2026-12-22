@@ -1,0 +1,45 @@
+Agenda:
+1. Introduction to Fullstack Webdevelopment
+Web Application
+Front End
+HTML - Hyper Text Markup Language
+CSS - Cascading Style Sheet
+Java Script - Dynamic - Interaction
+AJAX - Asynchronous Java Script and XML
+(interface with the back end)
+
+Back End (middleware)
+Python
+Flask/FastAPI (web framework)
+Database - SQLITE/MY-SQL
+
+Website - static
+Web application  - dynamic
+
+Visual Studio Code - IDE (Integrated Development Environment)
+
+
+Web Development
+Steps - html
+1. Create fullstackweb folder
+2. Create htmldemo folder inside fullstackweb folder
+3. Check whether visual studio code is installed
+in the system
+
+index.html
+aboutus.html
+offerings.html
+
+index.html - linked the aboutus.html and offerings.html
+using nav bar
+
+
+
+
+
+
+
+
+
+
+

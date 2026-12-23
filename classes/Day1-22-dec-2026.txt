@@ -34,6 +34,39 @@ index.html - linked the aboutus.html and offerings.html
 using nav bar
 
 
+www.kaushalya.tech
+git
+repositories
+look for pythonfullstack-dec-2026
+https://github.com/raghuprasadks/pythonfullstack-dec-2026
+
+Download programs from programs->html folder
+copy and paste the program inside your htmldemo folder
+and run the program
+w3schools html
+
+https://www.w3schools.com/html/
+
+file:///D:/kaushalya/consultancy/nhce/2026/nhce/degree/kasturinagar/fullstackweb/htmldemo/success.html?name=raghu&email=prasadraghuks%40gmail.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

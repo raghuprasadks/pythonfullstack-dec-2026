@@ -1,0 +1,53 @@
+Agenda:
+1. Recap
+Web Development
+Full Stack Web Development
+Front End
+Back End
+Technologies
+2. CSS
+Cascading Style Sheet
+Colors,fonts,layout
+step 1 - create cssdemo folder
+inside fullstackweb folder
+step 2 - open cssdemo folder in visual
+studio code
+step 3 - 1-gettingstarted.html
+style
+In-line Styling
+inside an element
+internal styling
+external styling..
+create a separate css file and attach it to html
+
+selector
+id
+class
+
+border
+margin
+padding
+
+div - division
+
+block level element
+h1..h6,p.. 
+inline element
+a ,img
+
+w3schools css
+https://www.w3schools.com/css/
+
+
+
+
+
+
+
+
+
+
+
+
+
+

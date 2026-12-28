@@ -38,6 +38,35 @@ a ,img
 w3schools css
 https://www.w3schools.com/css/
 
+www.kaushalya.tech
+git
+repositories
+https://github.com/raghuprasadks/pythonfullstack-dec-2026
+
+
+Modify program-3.html
+
+Add all the subjects in your last semester keep web development 
+and python programming as it is
+
+Run program-4.html
+
+Apply css to Signup page which we created 
+
+block
+
+program-5.html
+flex
+
+Responsive web design
+
+Bootstrap
+twitter
+
+
+
+
+
 
 
 

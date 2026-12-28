@@ -1,0 +1,87 @@
+Agenda:
+1. Recap - Java Script
+Interpreter and compiler
+datatypes - number,string,boolean,object
+int age=20;
+age=20
+typeof(age)
+open chrome browser
+right click and inspect
+click on console
+clear
+array - to store one or more than one value
+
+subjects =['programming','language 1','database']
+console.log("1st sem subjects ",subjects)
+subjects.length
+subjects[0]
+subjects[1]
+semesters=[1,'2nd sem',3]
+typeof(semesters)
+//array's datatype is object
+// java script object
+student={
+name:"ravi",
+course:"BCA",
+semester:2
+}
+student.name
+student.course
+
+students=
+[
+{
+name:"ravi",
+course:"BCA",
+semester:2
+},
+{
+name:"akshatha",
+course:"BCA",
+semester:2
+},
+{
+name:"joseph",
+course:"BCA",
+semester:2
+}
+]
+students[0]
+students[0].name
+DOM - Document Object Model
+tree structure
+
+
+Simple Calculator
+
+Assignment:
+1. Temperature converter - tempconverter.html
+Enter temperature in degree Fahrenheit : <text box>
+<Calculate>
+Temperature in degree Celsius is :
+
+Formula 
+°C = (°F − 32) × 5/9 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Java Script with HTML and CSS
+3. Python
+Building blocks
+syntax
+variables
+operators
+loops
+conditional statements
+functions

@@ -1,0 +1,8 @@
+Agenda:
+1. Revision of  CSS and bootstrap
+2. Introduction to java script
+3. Syntax
+4. Building blocks of java script
+variables,data types,operators,loops
+conditional statements,arrays
+5. Programs and assignment

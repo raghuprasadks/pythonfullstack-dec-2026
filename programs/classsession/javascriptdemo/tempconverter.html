@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature converter</title>
+</head>
+<body>
+    <h1>Temperature Converter</h1>
+    <label>Enter Temperture in degree Farenheit</label>
+    <input type="text" name="faren" id="faren"><br>
+    <button>Convert</button>
+    <label id="result"></label>
+    <script>
+        function tempconverter(){
+            f = document.getElementById("faren").value
+            c= (32-f)*(5/9)
+            console.log("temp in celcius",c)
+            document.getElementById("result").innerHTML=c
+        }
+    </script>
+    
+</body>
+</html>

@@ -68,6 +68,42 @@ subtraction()
 multiplication()
 division()
 
+Flask
+Flask is a lightweight Python micro web framework for building web apps and APIs quickly without forcing a rigid project layout or ORM
+
+create flaskdemo folder inside 
+fullstackweb folder
+
+to install any library in python
+pip install <library name>
+
+pip install flask
+
+in case above command does not work
+
+python -m pip install flask
+
+after you run flask program
+routes
+http://127.0.0.1:5000/
+http://127.0.0.1:5000/about
+
+http://127.0.0.1:5000/add/10/20
+
+[
+{
+"id":1,
+"name":"mobile"
+},
+{
+"id":2,
+"name":"laptop"
+}
+
+]
+
+
+
 
 
 

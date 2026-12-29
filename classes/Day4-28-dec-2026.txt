@@ -63,21 +63,27 @@ Temperature in degree Celsius is :
 Formula 
 °C = (°F − 32) × 5/9 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 2. Java Script with HTML and CSS
 3. Python
+same time as that of java
+java - enterprise level programming
+back end programming
+
+AI,ML,Generative AI
+
+Simple to use
+Multi purpose
+Backend,API,test automation,web development,cloud computing,AI
+free source,free downloadable
+To check python is installed in the system
+in terminal
+python --version
+
+Create pythondemo folder inside your fullstackweb folder
+
+
+
+
 Building blocks
 syntax
 variables

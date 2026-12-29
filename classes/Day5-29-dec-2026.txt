@@ -1,0 +1,75 @@
+Agenda:
+1. Recap 
+Python
+Datatypes -
+basic datatypes - classes
+int
+float
+str
+bool
+course="full stack"
+age='21'
+True,False
+Advanced datatypes
+list - array,dynamic,it can store 
+data of different datatypes
+tuple - constant array
+dictionary
+set
+
+create pythondemo folder
+open pythondemo  folder in vs code
+ 
+class and objects
+class - blue print or a template
+plan
+
+apartment - 2 bhk 3 bhk
+class
+apartment 1 - object
+apartment 2 - object
+Object oriented programming
+
+Inheritance
+polymorphism
+re-usability
+modularity
+
+student - 
+attributes/properties 
+name
+age
+address
+course
+sem
+
+functionality or methods
+attends a class
+takes a test
+get the result
+
+Account - class
+actnumber
+actholder
+bank
+branch
+balance
+
+openaccount
+deposit
+withdraw
+checkbalance
+
+account of rajesh in icici hebbal
+
+Class - Calculator
+add()
+subtraction()
+multiplication()
+division()
+
+
+
+
+
+

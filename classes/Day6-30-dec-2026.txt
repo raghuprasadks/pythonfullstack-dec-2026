@@ -1,0 +1,223 @@
+Agenda:
+1. Recap
+Python
+Flask
+API - Application programming interface
+JSON - Java Script Object Notion
+Java Script Object
+key value pair
+student={
+id:1,
+name:'ravi,
+course:'BCA'
+sem:2
+}
+
+JSON
+student={
+"id":1,
+"name":"ravi",
+"course":"BCA"
+"sem":2
+}
+
+URL - http://127.0.0.1/add/10/20
+127.0.0.1 - local system - local host
+public ip - 
+domain - aadhar - 187.23.45.3 - public
+Web service
+http://aadhar/verifyaadhar/<aadharno>
+{
+"aadharno":1234567891,
+"name":"ravi",
+"address":"Bengaluru"
+}
+
+POST
+GET
+UPDATE/PUT
+DELETE
+
+FLASK
+FASTAPI
+Templating engines
+JINGA - templating
+
+create flaskdemo folder
+open flaskdemo in visual studio code
+open terminal
+pip install flask
+if above fails
+python -m pip install flask
+
+www.kaushalya.tech
+git
+repositories
+pythonfullstack-dec-2026
+python 1-flask-gettingstarted.py
+http://127.0.0.1:5000/
+http://127.0.0.1:5000/about
+
+2nd program..
+http://127.0.0.1:5000/add/10/20
+http://127.0.0.1:5000/subtract/10/20
+
+172.24.192.1
+http://172.24.192.1:5000/add/10/20
+
+postman - Indian company - unicorn
+
+Install thunder client extension in vs code
+get
+http://127.0.0.1:5000/api/items
+
+post
+http://127.0.0.1:5000/api/items
+body->json
+{"name": "mobile", "category": "electronics"}
+
+delete
+http://127.0.0.1:5000/api/items/1
+
+PUT for update
+http://127.0.0.1:5000/api/items/2
+body->json
+{
+    "category": "perishable",
+    "name": "milk"
+  }
+
+
+create folder flasktemplatedemo
+under flasktemplatedemo
+
+create static folder
+create templates folder
+copy files from git
+open  flasktemplatedemo in vs code
+in the terminal
+python  app.py
+
+2.Database
+SQL
+SQLITE
+MYSQL
+file system - text file,excel,word
+Structured way
+
+E-Commerce
+Sign up
+name,mobile,email,password,address
+
+Database
+Table - Excel-Structure
+insert data
+customers
+
+Login
+Search for a product/item
+
+products
+code,name,description,supplier,price
+
+buy a product
+order
+orderid,orderdate,customer,amount,deliverystatus
+
+orderdetails
+orderid,orderdetailsid,product,price,qty,amount
+
+invoice
+
+RDBMS  - Relational Database Management System
+information is stored in table
+related information is linked
+using primary key and foreign key
+
+Oracle,mysql,ms-sql,sybase,postgres,sqlite
+SQL - Structured Query Language
+
+DBBrowser for SQLite
+https://sqlitebrowser.org/dl/
+DB Browser for SQLite - Standard installer for 64-bit Windows
+Adminsecure
+
+create sqlitedb folder under
+fullstackweb folder
+
+CREATE TABLE "customers" (
+	"customerid"	INTEGER,
+	"name"	TEXT NOT NULL,
+	"email"	TEXT NOT NULL,
+	"mobile"	NUMERIC NOT NULL,
+	"location"	TEXT NOT NULL,
+	PRIMARY KEY("customerid" AUTOINCREMENT)
+);
+CREATE TABLE "products" (
+	"productcode"	INTEGER,
+	"name"	TEXT NOT NULL,
+	"description"	TEXT NOT NULL,
+	"supplier"	TEXT NOT NULL,
+	"price"	INTEGER NOT NULL,
+	PRIMARY KEY("productcode" AUTOINCREMENT)
+
+);
+
+CREATE TABLE "students" (
+	"studentid"	INTEGER,
+	"name"	TEXT NOT NULL,
+	"course"	TEXT NOT NULL,
+	"college"	TEXT NOT NULL,	
+	PRIMARY KEY("studentid" AUTOINCREMENT)
+);
+
+C - Create R-Read U-Update D-Delete
+//Create
+insert into students(name,course,college) values("rohith","BCA","Bengaluru")
+//Read
+select * from students;
+select * from customers;
+select * from products;
+//Update
+update customers set name="raghu prasad" where customerid=1;
+//Delete
+delete from customers where customerid=1;
+select * from students where course="BCA";
+
+Fullstack
+1. Create Sqlite folder
+2. create templates folder under Sqlite folder
+copy html files to templates folder
+copy app.py directly to Sqlite folder
+copy college.db directly to Sqlite folder
+open Salite folder in vs code
+in terminal python app.py
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Fullstack Application Development
+Python,Flask,Jinga Templating Engine
+HTML,CSS

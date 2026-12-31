@@ -1,0 +1,19 @@
+Agenda:
+1. Revision
+Flask CRUD
+SQL
+Fullstack application
+2. Programming Test
+
+Step : www.kaushalya.tech
+click on git
+click on repositories
+
+3. Fullstack application
+4. Authentication,Authorization,Encryption,session
+http - stateless protocol
+cookie
+5.Web Servers - liveserver and Nginx
+6.Feedback 
+7. MCQ Test
+

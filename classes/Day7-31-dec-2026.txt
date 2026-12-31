@@ -50,6 +50,55 @@ python appcourse.py
 add_course.html
 courses.html
 
+Summary
+
+Fullstack web application
+
+Frontend,backend (application logic,database)
+
+html,css,js,python,flask,sqlite
+html - tags
+http - post,get,put and delete
+a href - anchor
+h1...h6, p, input type
+ul,ol,li..
+image, video,google map
+
+css - inline, internal ,external
+<h1 style={color:red}>this is h1</h1>
+bootstrap - twitter
+grid - 12 
+display : block
+display:flex
+javascript - datatypes,operators,
+events - onclick
+python - datatypes - 
+range(10)
+range(2,21,2)
+def 
+class and object
+Flask - 
+sql - CRUD
+create,read,update and delete
+insert
+select * from student where college='NHCK'
+update
+delete
+@app.route
+nginx - web server - reverse proxy server
+session 
+message - flask
+
+
+
+
+
+
+
+
+
+
+
 
 
 

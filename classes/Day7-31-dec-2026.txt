@@ -21,7 +21,43 @@ Aerospace
 These themes should be defined as a hackathon_list in the /hackathon
 route
 
+
 3. Fullstack application
+
+SQL,Flask,
+programs->sqlite
+Open SQLite folder in vs code
+dbbrowser for SQLite
+
+Test
+1. Create appcourse.py 
+2. Add following  methods
+add_course
+home()
+
+create course table in the database
+courseid - int - pk
+name - text
+description - text
+
+1
+BCA
+BCA General
+2
+BBA
+BBA marketing
+python appcourse.py
+add_course.html
+courses.html
+
+
+
+
+
+
+
+
+
 4. Authentication,Authorization,Encryption,session
 http - stateless protocol
 cookie

@@ -1,0 +1,92 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card shadow-sm mb-4">
+  <div class="card-body">
+    <h1 class="h4">Add a member</h1>
+    <form method="post" action="{{ url_for('members') }}" class="row g-2">
+      <div class="col-md-4">
+        <label class="form-label" for="member-name">Name</label>
+        <input class="form-control" id="member-name" name="name" required>
+      </div>
+      <div class="col-md-3">
+        <label class="form-label" for="member-phone">Phone number</label>
+        <input class="form-control" id="member-phone" name="phone" type="tel" required>
+      </div>
+      <div class="col-md-3">
+        <label class="form-label" for="member-email">Email</label>
+        <input class="form-control" id="member-email" name="email" type="email" required>
+      </div>
+      <div class="col-md-2 d-flex align-items-end">
+        <button class="btn btn-success w-100">Add member</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="card shadow-sm">
+  <div class="card-body">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2 class="h5 mb-0">Members <span class="badge bg-secondary">{{ members|length }}</span></h2>
+    </div>
+    <form method="get" action="{{ url_for('members') }}" class="row g-2 mb-3">
+      <div class="col-md-5">
+        <label class="visually-hidden" for="member-list-search">Search members by name or phone</label>
+        <input class="form-control" id="member-list-search" name="search" value="{{ search }}"
+          placeholder="Search by name or phone number">
+      </div>
+      <div class="col-auto">
+        <button class="btn btn-outline-success">Search</button>
+      </div>
+      {% if search %}
+      <div class="col-auto">
+        <a class="btn btn-outline-secondary" href="{{ url_for('members') }}">Clear search</a>
+      </div>
+      {% endif %}
+    </form>
+    <div class="table-responsive">
+    <table class="table table-striped align-middle">
+      <thead>
+        <tr>
+          <th>Sl. No.</th>
+          <th>Member name</th>
+          <th>Phone number</th>
+          <th>Email</th>
+          <th>Membership</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for member in members %}
+        <tr>
+          <td>{{ loop.index }}</td>
+          <td>{{ member.name }}</td>
+          <td>{{ member.phone }}</td>
+          <td>{{ member.email }}</td>
+          <td>
+            <span class="badge {{ 'bg-success' if member.is_active else 'bg-secondary' }}">
+              {{ 'Active' if member.is_active else 'Inactive' }}
+            </span>
+          </td>
+          <td>
+            <form method="post" action="{{ url_for('update_member_status') }}"
+              {% if member.is_active %}data-confirm="Deactivate this member? Their issue history will be kept, but they cannot borrow more books."{% endif %}>
+              <input type="hidden" name="phone" value="{{ member.phone }}">
+              <input type="hidden" name="is_active" value="{{ 0 if member.is_active else 1 }}">
+              <button class="btn btn-sm {{ 'btn-outline-danger' if member.is_active else 'btn-outline-success' }}">
+                {{ 'Deactivate' if member.is_active else 'Reactivate' }}
+              </button>
+            </form>
+          </td>
+        </tr>
+        {% else %}
+        <tr>
+          <td colspan="6" class="text-muted">No members found. Add a member using the form above.</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </div>
+</div>
+{% endblock %}
+    

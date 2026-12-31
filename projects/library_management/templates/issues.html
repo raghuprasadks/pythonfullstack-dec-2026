@@ -1,0 +1,117 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="card shadow-sm mb-4">
+  <div class="card-body">
+    <h5>Issue a book</h5>
+    {% if books and members %}
+    <form method="post" class="row g-2">
+      <div class="col-md-5">
+        <label class="form-label" for="book-dropdown-toggle">Book</label>
+        <div class="searchable-select" data-searchable-select>
+          <button class="searchable-select__toggle" id="book-dropdown-toggle" type="button"
+            aria-haspopup="listbox" aria-expanded="false">
+            <span data-select-label>Select a book</span>
+            <span class="searchable-select__arrow" aria-hidden="true"></span>
+          </button>
+          <input type="hidden" name="book_id" data-select-value>
+          <div class="searchable-select__menu" hidden>
+            <input class="form-control searchable-select__search" type="search"
+              placeholder="Search books by title or author" aria-label="Search books"
+              autocomplete="off" data-select-search>
+            <div class="searchable-select__options" role="listbox" aria-label="Available books">
+          {% for book in books %}
+              <button class="searchable-select__option" type="button" role="option"
+                aria-selected="false" data-value="{{ book.id }}">
+                {{ book.title }} - {{ book.author }} ({{ book.available }} available)
+              </button>
+          {% endfor %}
+            </div>
+            <p class="searchable-select__empty" hidden>No matching books.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-5">
+        <label class="form-label" for="member-dropdown-toggle">Member</label>
+        <div class="searchable-select" data-searchable-select>
+          <button class="searchable-select__toggle" id="member-dropdown-toggle" type="button"
+            aria-haspopup="listbox" aria-expanded="false">
+            <span data-select-label>Select a member</span>
+            <span class="searchable-select__arrow" aria-hidden="true"></span>
+          </button>
+          <input type="hidden" name="member_phone" data-select-value>
+          <div class="searchable-select__menu" hidden>
+            <input class="form-control searchable-select__search" type="search"
+              placeholder="Search members by name or phone" aria-label="Search members"
+              autocomplete="off" data-select-search>
+            <div class="searchable-select__options" role="listbox" aria-label="Active members">
+          {% for member in members %}
+              <button class="searchable-select__option" type="button" role="option"
+                aria-selected="false" data-value="{{ member.phone }}">
+                {{ member.name }} - {{ member.phone }}
+              </button>
+          {% endfor %}
+            </div>
+            <p class="searchable-select__empty" hidden>No matching members.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-2 d-flex align-items-end">
+        <button class="btn btn-success w-100">Issue book</button>
+      </div>
+    </form>
+    {% else %}
+      {% if not books %}
+      <p class="text-muted mb-2">No books are currently available to issue.</p>
+      {% endif %}
+      {% if not members %}
+      <p class="text-muted mb-0">Only active members can borrow books. Add or reactivate a member on the <a href="{{ url_for('members') }}">Members page</a>.</p>
+      {% endif %}
+    {% endif %}
+  </div>
+</div>
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h5 class="mb-2">Issue history</h5>
+    <div class="table-responsive">
+    <table class="table align-middle table-striped">
+      <thead>
+        <tr>
+          <th>Book</th>
+          <th>Member</th>
+          <th>Issued</th>
+          <th>Returned</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for issue in issues %}
+        <tr>
+          <td>{{ issue.title }}</td>
+          <td>{{ issue.member_name }} ({{ issue.member_phone }})</td>
+          <td>{{ issue.issue_date }}</td>
+          <td>
+            {% if issue.return_date %}
+            {{ issue.return_date }}
+            {% else %}
+            <span class="badge bg-warning text-dark">Not returned</span>
+            {% endif %}
+          </td>
+          <td>
+            {% if not issue.return_date %}
+            <form method="post" action="{{ url_for('return_book', issue_id=issue.id) }}">
+              <button class="btn btn-sm btn-outline-success">Mark returned</button>
+            </form>
+            {% endif %}
+          </td>
+        </tr>
+        {% else %}
+        <tr>
+          <td colspan="5" class="text-muted">No books issued yet.</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </div>
+</div>
+{% endblock %}
